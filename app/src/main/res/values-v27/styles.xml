@@ -1,0 +1,12 @@
+<resources>
+    <!-- Allow the game to render under display cutouts on P+ devices. -->
+    <style name="GameTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:colorPrimary">#FF4A6CF7</item>
+        <item name="android:colorAccent">#FF7B4DF7</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>

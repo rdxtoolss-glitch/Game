@@ -1,0 +1,6 @@
+// Root build file: only declares the plugins used by the app module.
+// No application code depends on any external library — everything is
+// written against the plain Android framework API.
+plugins {
+    id 'com.android.application' version '8.2.2' apply false
+}

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path android:pathData="M24,0 H84 A24,24 0 0 1 108,24 V84 A24,24 0 0 1 84,108 H24 A24,24 0 0 1 0,84 V24 A24,24 0 0 1 24,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0" android:startY="0"
+                android:endX="0" android:endY="108"
+                android:startColor="#FF243066"
+                android:endColor="#FF0A0E20" />
+        </aapt:attr>
+    </path>
+
+    <path android:pathData="M0,0 H108 V108 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="54" android:centerY="45.36"
+                android:gradientRadius="64"
+                android:startColor="#664A6BFF"
+                android:endColor="#004A6BFF" />
+        </aapt:attr>
+    </path>
+
+    <path android:pathData="M0,0 H108 V40 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0" android:startY="0"
+                android:endX="0" android:endY="40"
+                android:startColor="#12FFFFFF"
+                android:endColor="#00FFFFFF" />
+        </aapt:attr>
+    </path>
+
+    <path
+        android:pathData="M18,10 V98 M36,10 V98 M54,10 V98 M72,10 V98 M90,10 V98 M10,18 H98 M10,36 H98 M10,54 H98 M10,72 H98 M10,90 H98"
+        android:strokeColor="#14FFFFFF"
+        android:strokeWidth="0.8" />
+
+    <path
+        android:pathData="M24,1.5 H84 A22.5,22.5 0 0 1 106.5,24 V84 A22.5,22.5 0 0 1 84,106.5 H24 A22.5,22.5 0 0 1 1.5,84 V24 A22.5,22.5 0 0 1 24,1.5 Z"
+        android:strokeColor="#26FFFFFF"
+        android:strokeWidth="1.5" />
+</vector>

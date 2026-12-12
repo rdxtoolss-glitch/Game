@@ -1,0 +1,20 @@
+<resources>
+    <!--
+        Splash theme for Android 12+ (API 31+). Declared in the version
+        qualifier because the windowSplashScreen* attributes are API 31+.
+        The base theme (values/) carries the same background for older
+        devices via android:windowBackground.
+    -->
+    <style name="GameTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:windowSplashScreenBackground">@color/bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher</item>
+        <item name="android:windowSplashScreenAnimationDuration">0</item>
+        <item name="android:colorPrimary">#FF4A6CF7</item>
+        <item name="android:colorAccent">#FF7B4DF7</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>
